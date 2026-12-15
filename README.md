@@ -72,6 +72,8 @@ API:
 - Telegram: [@egorbrodilo](https://t.me/egorbrodilo)
 - Почта: [brode0404@mail.ru](mailto:brode0404@mail.ru)
 - Портфолио: [egorbrodilo.github.io](https://egorbrodilo.github.io)
+- Instagram: [@egorbrodilo](https://www.instagram.com/egorbrodilo/)
+- TikTok: [@egorbrodilo](https://www.tiktok.com/@egorbrodilo)
 - Kwork: [kwork.ru/user/egorbrodilo](https://kwork.ru/user/egorbrodilo)
 - Freelance.ru: [freelance.ru/egorbrodilo](https://freelance.ru/egorbrodilo)
 
