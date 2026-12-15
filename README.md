@@ -67,6 +67,14 @@ API:
 
 Сделаю пульт, Telegram-бота, связку с CRM или автоматический отчёт под ваши процессы.
 
+Егор Бродило, разработка ботов, пультов и отчётов для бизнеса:
+
+- Telegram: [@egorbrodilo](https://t.me/egorbrodilo)
+- Почта: [brode0404@mail.ru](mailto:brode0404@mail.ru)
+- Портфолио: [egorbrodilo.github.io](https://egorbrodilo.github.io)
+- Kwork: [kwork.ru/user/egorbrodilo](https://kwork.ru/user/egorbrodilo)
+- Freelance.ru: [freelance.ru/egorbrodilo](https://freelance.ru/egorbrodilo)
+
 ## Лицензия
 
 MIT, см. файл [LICENSE](LICENSE).
